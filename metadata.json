@@ -1,0 +1,6 @@
+{
+  "name": "Dashboard Builder By Shami",
+  "description": "Interactive dashboard builder with 12+ chart types, Gemini AI analytics, clean dataset preview / column type detection, filters, formulas, and premium PDF, Excel, and PowerPoint exports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
